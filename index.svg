@@ -1,17 +1,88 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:xhtml="http://www.w3.org/1999/xhtml"
-     width="100%" height="100%"
-     viewBox="0 0 1000 600">
+     width="100%" height="100%">
 
-  <rect width="1000" height="600" fill="#09090c"/>
+  <foreignObject width="100%" height="100%">
+    <xhtml:div xmlns="http://www.w3.org/1999/xhtml"
+      style="position:fixed;inset:0;background:#0a0a0b;color:white;font-family:Arial,sans-serif;">
 
-  <foreignObject x="0" y="0" width="100%" height="100%">
-    <xhtml:iframe
-      src="https://prestigeishere.github.io/Prestige/menu.html"
-      style="position:fixed;inset:0;width:100vw;height:100vh;border:0;background:#09090c;"
-      sandbox="allow-scripts allow-forms allow-popups">
-    </xhtml:iframe>
+      <style>
+        * { box-sizing:border-box; }
+        body { margin:0; }
+        #loader {
+          position:fixed;
+          inset:0;
+          display:flex;
+          flex-direction:column;
+          align-items:center;
+          justify-content:center;
+          gap:24px;
+          background:#0a0a0b;
+          z-index:2;
+          transition:opacity .3s;
+        }
+        .brand {
+          font-size:25px;
+          font-weight:800;
+          letter-spacing:7px;
+        }
+        .brand span { color:#a78bfa; }
+        .subtitle {
+          color:#888894;
+          font-size:12px;
+          letter-spacing:2px;
+        }
+        .bar {
+          width:140px;
+          height:2px;
+          background:#25252c;
+          overflow:hidden;
+        }
+        .bar:after {
+          content:"";
+          display:block;
+          height:100%;
+          width:40%;
+          background:#a78bfa;
+          animation:sweep 1.3s infinite;
+        }
+        @keyframes sweep {
+          from { transform:translateX(-100%); }
+          to { transform:translateX(350%); }
+        }
+        iframe {
+          position:fixed;
+          inset:0;
+          width:100%;
+          height:100%;
+          border:0;
+          background:#09090c;
+        }
+      </style>
+
+      <div id="loader">
+        <div class="brand">PRESTIGE<span>.</span></div>
+        <div class="subtitle">INITIALIZING EXPERIENCE</div>
+        <div class="bar"></div>
+      </div>
+
+      <iframe
+        id="frame"
+        src="https://prestigeishere.github.io/Prestige/menu.html"
+        sandbox="allow-scripts allow-forms allow-popups">
+      </iframe>
+
+      <script>
+        const frame = document.getElementById("frame");
+        const loader = document.getElementById("loader");
+
+        frame.addEventListener("load", function() {
+          loader.style.opacity = "0";
+          setTimeout(() => loader.remove(), 350);
+        });
+      </script>
+
+    </xhtml:div>
   </foreignObject>
-
 </svg>
