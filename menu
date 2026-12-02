@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prestige</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09090c;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 230px;
+    background: #0e0e13;
+    border-right: 1px solid #22222b;
+    padding: 28px 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+.section-label {
+    color: #666674;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 25px 0 12px;
+}
+
+.nav-item {
+    display: block;
+    padding: 12px;
+    margin-bottom: 6px;
+    color: #a1a1aa;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.nav-item.active,
+.nav-item:hover {
+    background: #1c1728;
+    color: #c4b5fd;
+}
+
+main {
+    margin-left: 230px;
+    padding: 45px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.top p {
+    color: #777784;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.status {
+    color: #a78bfa;
+    background: #1c1728;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+h1 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #858590;
+    font-size: 14px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #111116;
+    border: 1px solid #252530;
+    border-radius: 11px;
+    padding: 24px;
+    min-height: 145px;
+    transition: .2s;
+}
+
+.card:hover {
+    border-color: #8062bd;
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #858590;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.bottom {
+    margin-top: 60px;
+    color: #555560;
+    font-size: 11px;
+}
+
+@media(max-width: 700px) {
+    .sidebar {
+        width: 65px;
+        padding: 20px 8px;
+    }
+
+    .logo {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+    .nav-item {
+        font-size: 0;
+        text-align: center;
+    }
+
+    main {
+        margin-left: 65px;
+        padding: 25px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<aside class="sidebar">
+    <div class="logo">P<span>.</span>RESTIGE</div>
+
+    <div class="section-label">GENERAL</div>
+    <a class="nav-item active" href="#">Overview</a>
+    <a class="nav-item" href="#">Dashboard</a>
+
+    <div class="section-label">PREFERENCES</div>
+    <a class="nav-item" href="#">Settings</a>
+    <a class="nav-item" href="#">Information</a>
+</aside>
+
+<main>
+    <div class="top">
+        <div>
+            <h1>Prestige</h1>
+            <p>Welcome to your personal dashboard.</p>
+        </div>
+        <div class="status">● SYSTEM ONLINE</div>
+    </div>
+
+    <h2>Overview</h2>
+    <p class="description">
+        Your Prestige environment is ready.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Dashboard</h3>
+            <p>Your central Prestige control panel.</p>
+        </div>
+
+        <div class="card">
+            <h3>Customization</h3>
+            <p>Personalize your Prestige experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Information</h3>
+            <p>Details and information about Prestige.</p>
+        </div>
+    </div>
+
+    <div class="bottom">
+        PRESTIGE © 2026 — ALL RIGHTS RESERVED
+    </div>
+</main>
+
+</body>
+</html>
